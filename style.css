@@ -1,0 +1,27 @@
+body{
+    border: 1px solid;
+    box-shadow:  10px 0px 10px 0px rgb(155, 155, 155);
+    font-family:"Lato", sans-serif;
+    background-color: #fafafa;
+    width:550px;
+    margin:auto;
+    border-radius: 20px;
+    padding:30px;
+}
+
+h1{
+    text-align: center ;
+}
+
+#image{
+    border-radius: 50%;
+    display: inline;
+   border: 4px dotted #77441a;
+   float: left;
+   margin: 10px;
+    
+}
+#text{
+    	font-size: large;
+    text-align: justify ;
+}
